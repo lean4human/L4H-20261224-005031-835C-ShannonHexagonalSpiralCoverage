@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261224-005031-835C-ShannonHexagonalSpiralCoverage",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "bbc437dc047081e14024a81115c35ae60e495e45cd347bd742a575e755628819",
+      "source": {
+        "revision": "84adea212288a0d08ff890b53d18859a0033d6f4",
+        "path": "README.md",
+        "sha256": "2053741b5f75764ac88e94f84bec05f85dafee80cef9ec328d53ee9a7fbcc43a",
+        "authors": [
+          "Scott R. Shannon"
+        ],
+        "locator": "Scott R. Shannon, OEIS A396357, revision thirty, lines five to seven, covering conjecture for the spiral starting at two. The spiral is drawn on lines eleven to thirty.",
+        "prior_credit": "Scott R. Shannon stated the conjecture. Alienchisel recorded it in axial coordinates. In Open Math Agents, qixingyiguan proved existence and the occurrence of arbitrarily large multiples, crediting wzwzwz9394 for the first appearance idea. derek1403 linked the existence proof to the first step. The simultaneous neighborhood condition remains open."
+      },
+      "reading": {
+        "en": {
+          "statement": "Use coordinates $(x,y)$ for hexagons, with the positive axes pointing east and northeast. The six neighbor steps in counterclockwise order are\n$$(0,1),\\ (-1,1),\\ (-1,0),\\ (0,-1),\\ (1,-1),\\ (1,0).$$\nStart at $(0,0)$ with $a(1)=2$. For each $r=1,2,\\ldots$, first visit $(r,1-r)$. From there take $r-1$ steps in the first direction above and $r$ steps in each of the remaining five directions in order. This lists the $6r$ cells of ring $r$.\n\nAt each new cell write the least unused positive integer having greatest common divisor greater than $1$ with **each** already filled neighbor. The common factors may differ. Let $a(n)$ be the label at the $n$th visit, counting the center.\n\nIs it true that for every integer $v>1$ there is an index $n\\ge 1$ with $a(n)=v$?",
+          "title": "Does Shannon’s hexagonal spiral contain every integer greater than one?",
+          "value": "The known result allows different multiples to occur at different places. Coverage asks for the prescribed value itself."
+        },
+        "zh": {
+          "statement": "用坐标 $(x,y)$ 标记正六边形格子，两条正半轴分别指向东和东北。逆时针列出六个相邻方向的步向量\n$$(0,1),\\ (-1,1),\\ (-1,0),\\ (0,-1),\\ (1,-1),\\ (1,0).$$\n从中心 $(0,0)$ 开始，填入 $a(1)=2$。对 $r=1,2,\\ldots$，先到达 $(r,1-r)$，再沿上述第一个方向走 $r-1$ 步，随后按顺序沿其余五个方向各走 $r$ 步。这样依次走过第 $r$ 圈的 $6r$ 个格子。\n\n每到一个新格，填入与每个已填相邻格中的数都有大于 $1$ 的公因数的最小未用正整数。不同邻格所对应的公因数可以不同。从中心算起，第 $n$ 个格子里的数记为 $a(n)$。\n\n是否对每个整数 $v>1$，都存在下标 $n\\ge 1$ 使 $a(n)=v$？",
+          "title": "香农的六角螺旋能否覆盖所有大于一的整数？",
+          "value": "已知结果允许不同倍数在不同位置出现。覆盖猜想要求每个指定的整数本身都出现。"
+        }
+      }
+    }
+  }
 }
